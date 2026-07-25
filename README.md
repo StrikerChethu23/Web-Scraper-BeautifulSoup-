@@ -1,7 +1,8 @@
  WEB SCRAPER USING BEAUTIFULSOUP
 
-Project Overview
+Intern ID: CITS7765
 
+Project Overview
 The Web Scraper is a powerful and flexible Python-based tool that extracts structured data from websites. It supports various websites, custom selectors, pagination, JavaScript rendering, and exports data to multiple formats.
 
 This project was developed as part of a **Python Programming Internship** to demonstrate proficiency in:
